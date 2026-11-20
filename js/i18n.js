@@ -10,8 +10,8 @@ const translations = {
 
         "hero.greeting": "Hello, I am",
         "hero.title": "Game, Graphics & Simulation Engineer",
-        "hero.availability": "Seeking Werkstudent Role in Game, Graphics & Simulation | Work Authorization: 20h/week",
-        "hero.summary": "Engineer with 2+ years of professional experience specializing in gameplay systems, graphics programming, physics & real-time simulations, multiplayer features, playable ads, WebGL, and mobile game development. Contributed to live operations on titles like Temple Run, delivered 20+ optimized playable ads, and developed Ethernal Engine (a custom C++/OpenGL game engine). Currently pursuing an M.Sc. in Game Technologies at Bonn-Rhein-Sieg University of Applied Sciences in Bonn, Germany. Actively seeking Werkstudent (Working Student) roles in Game, Graphics & Simulation with work authorization for 20h/week.",
+        "hero.availability": "Seeking Werkstudent & Internship Roles in Game, Graphics & Simulation | Work Authorization: 20 hrs/week & Full-Time Internships in Germany",
+        "hero.summary": "Engineer with 2+ years of professional experience specializing in gameplay systems, graphics programming, physics & real-time simulations, multiplayer features, playable ads, WebGL, and mobile game development. Contributed to live operations on titles like Temple Run, delivered 20+ optimized playable ads, and developed Ethernal Engine (a custom C++/OpenGL game engine). Currently pursuing an M.Sc. in Game Technologies at Bonn-Rhein-Sieg University of Applied Sciences in Bonn, Germany. Actively seeking Werkstudent (Working Student) and full-time internship roles in Game, Graphics & Simulation with work authorization for 20 hrs/week & full-time internships in Germany.",
         "hero.viewWork": "View My Work",
         "hero.contactMe": "Contact Me",
         "hero.cv": "CV",
@@ -82,6 +82,12 @@ const translations = {
         "projects.ethernal.bullet4": "Integrated industry-standard libraries including Assimp, GLM, GLAD, GLFW, stb_image, ImGui, and ImGuizmo to support rendering, asset importing, math, window management, and editor functionality.",
         "projects.ethernal.bullet5": "Currently expanding the engine with scene serialization, shadow mapping, environment lighting, post-processing effects, skeletal animation, physics integration, scripting, and further renderer optimizations.",
 
+        "projects.projectlight.title": "Project Light",
+        "projects.projectlight.role": "Role: Hardware Engineering & Player Interaction (Ongoing)",
+        "projects.projectlight.bullet1": "Developing a custom torch controller using ESP32, gyroscope, buttons, and haptic feedback for immersive VR interactions.",
+        "projects.projectlight.bullet2": "Integrating Meta Quest hand tracking to support natural hand movement and interaction with the virtual torch.",
+        "projects.projectlight.bullet3": "Developing a Unity-based VR puzzle game focused on light manipulation, reflection, and spatial problem-solving as part of a two-semester Master’s project.",
+
         "projects.godzilla.title": "Godzilla x Kong: Titan Chasers",
         "projects.godzilla.desc": "One of the most challenging playable ad projects due to the requirement of optimizing 3D models, textures, and UI assets to keep the build size under 5 MB. Implemented gameplay systems that support different human and monster teams, while also creating optimized particle effects for multiple human and monster interactions.",
         "projects.flophouse.title": "Flop House",
@@ -118,6 +124,8 @@ const translations = {
         "projects.video": "Video",
         "projects.github": "GitHub",
         "projects.credits": "Credits",
+        "projects.preview": "Preview",
+        "projects.overview": "Project Overview",
         "projects.showAll": "Show All Projects",
         "projects.showLess": "Show Less",
 
@@ -144,13 +152,12 @@ const translations = {
         "skills.libraries": "Libraries & Tools",
 
         "contact.title": "Get In Touch",
-        "contact.desc": "I am currently based in Bonn, Germany and actively looking for Werkstudent (Working Student) roles in Game, Graphics & Simulation Engineering (Work Authorization: 20h/week). Whether you have an open position or just want to connect, feel free to reach out!",
+        "contact.desc": "I am currently based in Bonn, Germany and actively looking for Werkstudent (Working Student) and full-time internship roles in Game, Graphics & Simulation Engineering (Work Authorization: 20 hrs/week & full-time internships in Germany). Whether you have an open position or just want to connect, feel free to reach out!",
         "contact.location": "Bonn, Germany",
 
         "lor.xansr": "Letter of Recommendation – Xansr Technologies",
         "lor.funcell": "Letter of Recommendation – Funcell Games",
         "lor.gtu": "Letter of Recommendation – GTU",
-        "footer.text": "© 2026 Ansh Patel. Developed with passion."
     },
     de: {
         "nav.about": "Über mich",
@@ -163,8 +170,8 @@ const translations = {
 
         "hero.greeting": "Hallo, ich bin",
         "hero.title": "Game, Graphics & Simulation Engineer",
-        "hero.availability": "Werkstudentenstelle in Game, Graphics & Simulation gesucht | Arbeitserlaubnis: 20 Std./Woche",
-        "hero.summary": "Engineer mit 2+ Jahren Berufserfahrung, spezialisiert auf Gameplay-Systeme, Grafikprogrammierung, Physik- & Echtzeitsimulationen, Multiplayer-Features, Playable Ads, WebGL- und Mobile-Game-Entwicklung. Mitwirkung an Live-Operations von Titeln wie Temple Run, Entwicklung von über 20 optimierten Playable Ads und der Ethernal Engine (einer maßgeschneiderten C++/OpenGL Game-Engine). Derzeit Studium des M.Sc. in Game Technologies an der Hochschule Bonn-Rhein-Sieg in Bonn, Deutschland. Aktuell auf der Suche nach einer Werkstudentenstelle im Bereich Game, Graphics & Simulation mit Arbeitserlaubnis für 20 Std./Woche.",
+        "hero.availability": "Werkstudenten- & Praktikumsstellen in Game, Graphics & Simulation gesucht | Arbeitserlaubnis: 20 Std./Woche & Vollzeit-Praktika in Deutschland",
+        "hero.summary": "Engineer mit 2+ Jahren Berufserfahrung, spezialisiert auf Gameplay-Systeme, Grafikprogrammierung, Physik- & Echtzeitsimulationen, Multiplayer-Features, Playable Ads, WebGL- und Mobile-Game-Entwicklung. Mitwirkung an Live-Operations von Titeln wie Temple Run, Entwicklung von über 20 optimierten Playable Ads und der Ethernal Engine (einer maßgeschneiderten C++/OpenGL Game-Engine). Derzeit Studium des M.Sc. in Game Technologies an der Hochschule Bonn-Rhein-Sieg in Bonn, Deutschland. Aktuell auf der Suche nach Werkstudenten- und Vollzeit-Praktikumsstellen im Bereich Game, Graphics & Simulation mit Arbeitserlaubnis für 20 Std./Woche & Vollzeit-Praktika in Deutschland.",
         "hero.viewWork": "Meine Arbeit ansehen",
         "hero.contactMe": "Kontaktiere mich",
         "hero.cv": "Lebenslauf",
@@ -235,6 +242,12 @@ const translations = {
         "projects.ethernal.bullet4": "Integration branchenüblicher Bibliotheken wie Assimp, GLM, GLAD, GLFW, stb_image, ImGui und ImGuizmo zur Unterstützung von Rendering, Asset-Import, Mathematik, Fenstermanagement und Editor-Funktionalität.",
         "projects.ethernal.bullet5": "Derzeitige Erweiterung der Engine um Szenenserialisierung, Shadow Mapping, Umgebungsbeleuchtung, Post-Processing-Effekte, Skelettanimation, Physikintegration, Skripting und weitere Renderer-Optimierungen.",
 
+        "projects.projectlight.title": "Project Light",
+        "projects.projectlight.role": "Rolle: Hardware-Entwicklung & Spielerinteraktion (Laufendes Projekt)",
+        "projects.projectlight.bullet1": "Entwicklung eines maßgeschneiderten Taschenlampen-Controllers mit ESP32, Gyroskop, Tasten und haptischem Feedback für immersive VR-Interaktionen.",
+        "projects.projectlight.bullet2": "Integration von Meta Quest Hand-Tracking zur Unterstützung natürlicher Handbewegungen und Interaktion mit der virtuellen Taschenlampe.",
+        "projects.projectlight.bullet3": "Entwicklung eines Unity-basierten VR-Rätselspiels mit Fokus auf Lichtmanipulation, Reflexion und räumliche Problemlösung im Rahmen eines zweisemestrigen Masterprojekts.",
+
         "projects.godzilla.title": "Godzilla x Kong: Titan Chasers",
         "projects.godzilla.desc": "Eines der anspruchsvollsten Playable-Ad-Projekte aufgrund der Anforderung, 3D-Modelle, Texturen und UI-Assets zu optimieren, um die Build-Größe unter 5 MB zu halten. Ich habe Gameplay-Systeme implementiert, die verschiedene Menschen- und Monster-Teams unterstützen, und gleichzeitig optimierte Partikeleffekte für vielfältige Interaktionen zwischen Menschen und Monstern erstellt.",
         "projects.flophouse.title": "Flop House",
@@ -271,6 +284,8 @@ const translations = {
         "projects.video": "Video",
         "projects.github": "GitHub",
         "projects.credits": "Credits",
+        "projects.preview": "Vorschau",
+        "projects.overview": "Projektübersicht",
         "projects.showAll": "Alle Projekte anzeigen",
         "projects.showLess": "Weniger anzeigen",
 
@@ -299,7 +314,7 @@ const translations = {
         "skills.libraries": "Bibliotheken & Tools",
 
         "contact.title": "Kontakt Aufnehmen",
-        "contact.desc": "Ich befinde mich derzeit in Bonn, Deutschland, und suche aktiv nach einer Werkstudentenstelle im Bereich Game, Graphics & Simulation Engineering (Arbeitserlaubnis für 20 Std./Woche vorhanden). Wenn Sie eine offene Stelle haben oder sich einfach vernetzen möchten, melden Sie sich gerne!",
+        "contact.desc": "Ich befinde mich derzeit in Bonn, Deutschland, und suche aktiv nach Werkstudenten- und Vollzeit-Praktikumsstellen im Bereich Game, Graphics & Simulation Engineering (Arbeitserlaubnis: 20 Std./Woche & Vollzeit-Praktika in Deutschland). Wenn Sie eine offene Stelle haben oder sich einfach vernetzen möchten, melden Sie sich gerne!",
         "contact.location": "Bonn, Deutschland",
         "lor.xansr": "Empfehlungsschreiben – Xansr Technologies",
         "lor.funcell": "Empfehlungsschreiben – Funcell Games",
