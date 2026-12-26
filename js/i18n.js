@@ -83,7 +83,7 @@ const translations = {
         "projects.ethernal.bullet5": "Currently expanding the engine with scene serialization, shadow mapping, environment lighting, post-processing effects, skeletal animation, physics integration, scripting, and further renderer optimizations.",
 
         "projects.projectlight.title": "Project Light",
-        "projects.projectlight.role": "Role: Hardware Engineering & Player Interaction (Ongoing)",
+        "projects.projectlight.role": "Role: Hardware & UI Engineering | Gameplay Programming Support (Ongoing)",
         "projects.projectlight.bullet1": "Developing a custom torch controller using ESP32, gyroscope, buttons, and haptic feedback for immersive VR interactions.",
         "projects.projectlight.bullet2": "Integrating Meta Quest hand tracking to support natural hand movement and interaction with the virtual torch.",
         "projects.projectlight.bullet3": "Developing a Unity-based VR puzzle game focused on light manipulation, reflection, and spatial problem-solving as part of a two-semester Master’s project.",
@@ -124,8 +124,8 @@ const translations = {
         "projects.video": "Video",
         "projects.github": "GitHub",
         "projects.credits": "Credits",
-        "projects.preview": "Preview",
-        "projects.overview": "Project Overview",
+        "projects.gameplay1": "Gameplay 1",
+        "projects.gameplay2": "Gameplay 2",
         "projects.showAll": "Show All Projects",
         "projects.showLess": "Show Less",
 
@@ -243,7 +243,7 @@ const translations = {
         "projects.ethernal.bullet5": "Derzeitige Erweiterung der Engine um Szenenserialisierung, Shadow Mapping, Umgebungsbeleuchtung, Post-Processing-Effekte, Skelettanimation, Physikintegration, Skripting und weitere Renderer-Optimierungen.",
 
         "projects.projectlight.title": "Project Light",
-        "projects.projectlight.role": "Rolle: Hardware-Entwicklung & Spielerinteraktion (Laufendes Projekt)",
+        "projects.projectlight.role": "Rolle: Hardware- & UI-Entwicklung | Unterstützung in Gameplay-Programmierung (Laufendes Projekt)",
         "projects.projectlight.bullet1": "Entwicklung eines maßgeschneiderten Taschenlampen-Controllers mit ESP32, Gyroskop, Tasten und haptischem Feedback für immersive VR-Interaktionen.",
         "projects.projectlight.bullet2": "Integration von Meta Quest Hand-Tracking zur Unterstützung natürlicher Handbewegungen und Interaktion mit der virtuellen Taschenlampe.",
         "projects.projectlight.bullet3": "Entwicklung eines Unity-basierten VR-Rätselspiels mit Fokus auf Lichtmanipulation, Reflexion und räumliche Problemlösung im Rahmen eines zweisemestrigen Masterprojekts.",
@@ -284,8 +284,8 @@ const translations = {
         "projects.video": "Video",
         "projects.github": "GitHub",
         "projects.credits": "Credits",
-        "projects.preview": "Vorschau",
-        "projects.overview": "Projektübersicht",
+        "projects.gameplay1": "Gameplay 1",
+        "projects.gameplay2": "Gameplay 2",
         "projects.showAll": "Alle Projekte anzeigen",
         "projects.showLess": "Weniger anzeigen",
 
